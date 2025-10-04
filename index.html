@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Mi Blog Culinario - Sazón Joven</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <h1><i class="fas fa-utensils"></i> Sazón Joven</h1>
+                <p>Recetas que dominan tu feed</p>
+            </div>
+            <nav class="nav-menu">
+                <ul class="menu-list">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#recetas">Recetas</a></li>
+                    <li><a href="#categorias">Categorías</a></li>
+                    <li><a href="#sobre-mi">Sobre Mí</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger-menu"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Descubre el Arte de la Cocina</h1>
+            <p>Recetas virales, técnicas pro y sabores que te hacen el chef del grupo.</p>
+            <a href="#recetas" class="cta-button">Explorar Recetas</a>
+        </div>
+    </section>
+
+    <section class="featured-recipes" id="recetas">
+        <div class="container">
+            <h2>Recetas Destacadas</h2>
+            <div class="recipes-grid"> <article class="recipe-card">
+                    <div class="recipe-image">
+                        <img src="imagenes/pozole.jpeg" alt="Lasaña tradicional italiana">
+                        <span class="recipe-badge popular-badge">Popular <i class="fas fa-fire"></i></span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>pozole</h3>
+                        <p>Una receta tradicional mexicana con maiz y carne de cerdo.</p>
+                        <div class="recipe-meta">
+                            <span><i class="far fa-clock"></i> 150 min</span>
+                            <span><i class="fas fa-chart-bar"></i> Media</span>
+                            <span><i class="fas fa-user-friends"></i> 8 personas</span>
+                        </div>
+                        <a href="pozole/index.html" class="recipe-button">Ver Receta</a>
+                    </div>
+                </article>
+
+                <article class="recipe-card">
+                    <div class="recipe-image">
+                        <img src="imagenes/enchiladas.jpeg" alt="Guacamole mexicano">
+                        <span class="recipe-badge spicy-badge">Picante <i class="fas fa-pepper-hot"></i></span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>enchiladas suizas</h3>
+                        <p>Platillo mexicano que consiste en tortillas de maiz rellenas de pollo...</p>
+                        <div class="recipe-meta">
+                            <span><i class="far fa-clock"></i> 60 min</span>
+                            <span><i class="fas fa-chart-bar"></i> Fácil</span>
+                            <span><i class="fas fa-user-friends"></i> 4 personas</span>
+                        </div>
+                        <a href="enchiladas/index.html" class="recipe-button">Ver Receta</a>
+                    </div>
+                </article>
+
+                <article class="recipe-card">
+                    <div class="recipe-image">
+                        <img src="imagenes/ensalada.jpeg" alt="Sushi casero">
+                        <span class="recipe-badge healthy-badge">Saludable <i class="fas fa-leaf"></i></span>
+                    </div>
+                    <div class="recipe-content">
+                        <h3>Ensalada de atun</h3>
+                        <p>Es una receta rapida y muy facil de realizar.</p>
+                        <div class="recipe-meta">
+                            <span><i class="far fa-clock"></i> 20 min</span>
+                            <span><i class="fas fa-chart-bar"></i> Facil</span>
+                            <span><i class="fas fa-user-friends"></i> 2-4 personas</span>
+                        </div>
+                        <a href="ensalada/index.html" class="recipe-button">Ver Receta</a>
+                    </div>
+                </article>
+                
+                <article class="recipe-card">
+                    <div class="recipe-image">
+                        <img src="imagenes/donitas.jpeg" alt="Tiramisú italiano">
+                        <span class="recipe-badge featured-badge"><i class="fas fa-star"></i> Receta Destacada</span> </div>
+                    <div class="recipe-content">
+                        <h3> Mini Donitass</h3>
+                        <p>Es un postre muy delicioso y que lo puedes preparar a tu gusto.</p>
+                        <div class="recipe-meta">
+                            <span><i class="far fa-clock"></i> 30 min</span>
+                            <span><i class="fas fa-chart-bar"></i> Media</span>
+                            <span><i class="fas fa-user-friends"></i> 28 personas</span>
+                        </div>
+                        <a href="donitas/index.html" class="recipe-button"> Ver Receta</a>
+                    </div>
+                </article>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="categories" id="categorias">
+        <div class="container">
+            <h2>Categorías Populares</h2>
+            <div class="categories-grid">
+                
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-pasta"></i></div>
+                    <h3>Pastas</h3>
+                    <p>5 recetas</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-salad"></i></div>
+                    <h3>Ensaladas</h3>
+                    <p>8 recetas</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-ice-cream"></i></div>
+                    <h3>Postres</h3>
+                    <p>6 recetas</p>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-carrot"></i></div>
+                    <h3>Vegetariano</h3>
+                    <p>7 recetas</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="sobre-mi">
+        <div class="container about-content">
+            <div class="about-text">
+                <h2>Sobre Mí: La Chef Detrás del Teclado</h2>
+                <p>¡Hola! Soy Iris, una chica de 16 años. Crecí viendo a mi madre preparar platillos increíbles y ahora me gustaria compartirlas contigo.</p>
+                <p>Mi misión es demostrar que cocinar puede ser **divertido, creativo y accesible** para todos. ¡Olvídate de la comida de microondas y domina la cocina!</p>
+
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="#"><i class="fab fa-tiktok"></i> TikTok</a>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="imagenes/iriss.jpeg" alt="Iris en la cocina">
+            </div>
+        </div>
+    </section>
+    
+    <section class="newsletter">
+        <div class="container newsletter-content">
+            <h2><i class="fas fa-envelope"></i> Suscríbete al Newsletter</h2>
+            <p>Sé el primero en probar nuevas recetas virales cada semana. ¡Es gratis!</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Tu email aqui..." required>
+                <button type="submit">Suscribirme</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="main-footer" id="contacto">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>Sazón Joven</h3>
+                <p>Compartiendo el sabor de la nueva generación desde 2025</p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#recetas">Recetas</a></li>
+                    <li><a href="#categorias">Categorías</a></li>
+                    <li><a href="#sobre-mi">Sobre Mí</a></li>
+                </ul>
+            </div>
+            <div class="footer-section" id="contact-info">
+                <h4>Contacto</h4>
+                <p><i class="fas fa-at"></i> irm7958@gmail.com</p>
+                <p><i class="fas fa-phone"></i> 7226413815</p>
+                <p><i class="fas fa-map-marker-alt"></i> Estado de México</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modo Oscuro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="theme-toggle">Cambiar Modo</button>
+    <script src="script.js"></script>
+</body>
+</html>

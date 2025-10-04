@@ -1,0 +1,408 @@
+/* FUNDAMENTOS CSS: Paleta de Colores Suaves y Elegantes (Pastel) */
+:root {
+    /* Nueva Paleta: Menta, Melocotón y Gris Claro (Pastel Suave) */
+    --color-principal: #A8DADC; /* Menta Suave (Accent Primario) */
+    --color-secundario: #454D66; /* Azul Marino Suave (Textos y Fondos Oscuros) */
+    --color-fondo-claro: #F7F7F7; /* Gris Muy Claro (Fondo Principal) */
+    --color-texto-claro: #FFFFFF; /* Texto en fondos oscuros */
+    --color-acento-secundario: #FFC0CB; /* Rosa Melocotón (Accent Secundario/Botones) */
+    --color-sombra: rgba(0, 0, 0, 0.05); /* Sombra muy, muy suave */
+    --color-borde: #E0E0E0;
+    
+    /* Tipografía */
+    --fuente-titulo: 'Playfair Display', serif; /* Elegante */
+    --fuente-cuerpo: 'Montserrat', sans-serif; /* Moderna y legible */
+}
+
+/* RESET y Globales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Modelo de caja consistente */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fuente-cuerpo); /* Tipografía moderna */
+    color: var(--color-secundario);
+    background-color: var(--color-fondo-claro);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+h1, h2, h3 {
+    font-family: var(--fuente-titulo);
+    color: var(--color-secundario);
+    margin-bottom: 0.5em;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-principal);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #8EB3B4; /* Tono más oscuro del Menta al pasar el mouse */
+}
+
+section {
+    padding: 60px 0;
+}
+
+/* --- HEADER Y NAVEGACIÓN --- */
+.main-header {
+    background-color: var(--color-texto-claro);
+    border-bottom: 1px solid var(--color-borde);
+    position: sticky; /* Menú sticky */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px var(--color-sombra);
+}
+
+.header-container {
+    display: flex; /* Flexbox para el header */
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    color: var(--color-secundario);
+}
+
+.logo p {
+    font-size: 0.8rem;
+    color: #999;
+    margin-top: -5px;
+}
+
+/* Menú Desktop */
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+}
+
+.nav-menu li {
+    margin-left: 25px;
+}
+
+.nav-menu a {
+    display: block;
+    padding: 5px 0;
+    font-weight: 600;
+    color: var(--color-secundario);
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Reto Creativo: Efecto Subrayado Animado */
+.nav-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--color-acento-secundario); /* Rosa pastel */
+    transition: width 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
+
+.hamburger-menu {
+    display: none;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--color-principal);
+}
+
+/* --- ESTILOS ESPECÍFICOS DE LA PÁGINA DE RECETA --- */
+
+.recipe-page {
+    padding-top: 40px;
+    padding-bottom: 80px;
+}
+
+.recipe-title {
+    font-size: 2.8rem;
+    color: var(--color-secundario);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.recipe-intro {
+    text-align: center;
+    font-style: italic;
+    color: #777;
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+}
+
+.recipe-meta-data {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 40px;
+    font-weight: 600;
+    color: var(--color-secundario);
+}
+
+.recipe-meta-data i {
+    color: var(--color-acento-secundario);
+    margin-right: 5px;
+}
+
+/* --- LAYOUT DE DOS COLUMNAS (Flexbox) --- */
+.recipe-layout {
+    display: flex; /* Usamos Flexbox para el layout principal */
+    gap: 40px;
+}
+
+.recipe-main {
+    flex: 3; /* 3/4 del ancho para el contenido principal */
+}
+
+.recipe-sidebar {
+    flex: 1; /* 1/4 del ancho para la barra lateral */
+    background-color: var(--color-texto-claro); /* Fondo blanco */
+    padding: 25px;
+    border-radius: 12px;
+    align-self: flex-start; /* Se pega a la parte superior */
+    box-shadow: 0 4px 10px var(--color-sombra);
+}
+
+.recipe-sidebar h3 {
+    font-size: 1.4rem;
+    border-bottom: 2px solid var(--color-principal); /* Línea Menta */
+    padding-bottom: 8px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    color: var(--color-secundario);
+}
+
+/* Lista de Ingredientes (Personalizada) */
+.ingredient-list {
+    list-style: none;
+}
+
+.ingredient-list li {
+    margin-bottom: 8px;
+    position: relative;
+    padding-left: 18px;
+}
+
+.ingredient-list li::before {
+    content: '•';
+    color: var(--color-acento-secundario); /* Bullet Rosa Melocotón */
+    font-weight: bold;
+    font-size: 1.5rem;
+    position: absolute;
+    left: 0;
+    top: -5px;
+}
+
+/* Lista de Pasos (Numerada Personalizada) */
+.steps-list {
+    list-style: none;
+    counter-reset: step-counter; /* Inicializa el contador */
+    padding-left: 0;
+}
+
+.steps-list li {
+    list-style: none;
+    margin-bottom: 30px;
+    padding-left: 45px;
+    position: relative;
+    line-height: 1.6;
+    font-size: 1.05rem;
+}
+
+.steps-list li::before {
+    counter-increment: step-counter; /* Incrementa el contador */
+    content: counter(step-counter); /* Muestra el número */
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: var(--color-principal); /* Círculo Menta */
+    color: var(--color-secundario);
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-image-placeholder {
+    margin-top: 40px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 15px var(--color-sombra);
+}
+
+.recipe-image-placeholder img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.recipe-image-placeholder figcaption {
+    background-color: #EDEDED;
+    padding: 10px;
+    text-align: center;
+    font-style: italic;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.tip-box {
+    background-color: var(--color-principal);
+    color: var(--color-secundario);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.tip-box h4 {
+    color: var(--color-secundario);
+    font-family: var(--fuente-cuerpo);
+    margin-top: 0;
+}
+
+/* --- FOOTER (Reutilizado) --- */
+.main-footer {
+    background-color: var(--color-secundario); /* Fondo Azul Marino Suave (oscuro) */
+    color: #E0E0E0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 0;
+    flex-wrap: wrap; 
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin: 15px;
+}
+
+.footer-section h3 {
+    font-size: 1.5rem;
+    color: var(--color-texto-claro);
+    margin-bottom: 15px;
+}
+
+.footer-section h4 {
+    color: var(--color-principal); /* Menta para subtítulos */
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li a {
+    color: #E0E0E0;
+    display: block;
+    padding: 3px 0;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: var(--color-acento-secundario); /* Rosa Melocotón al pasar el mouse */
+}
+
+.contact-info p i {
+    margin-right: 10px;
+    color: var(--color-acento-secundario);
+}
+
+.footer-bottom {
+    background-color: #383F54;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.85rem;
+    color: #B0B0B0;
+}
+
+/* --- DISEÑO RESPONSIVE: Mobile First --- */
+
+/* Adaptación para la página de receta (Tablet/Mobile) */
+@media (max-width: 900px) {
+    .recipe-layout {
+        flex-direction: column; /* Apilar columnas */
+        gap: 30px;
+    }
+
+    .recipe-sidebar {
+        order: -1; /* Mover la barra lateral encima del contenido principal */
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .recipe-title {
+        font-size: 2rem;
+    }
+}
+
+
+/* Versión Tablet (min-width: 768px) */
+@media (min-width: 768px) {
+    .footer-content {
+        justify-content: space-around;
+        gap: 20px;
+    }
+}
+
+.olla{
+    width:100px;  
+   height:100px;
+   border-radius: 20px;
+   object-fit: contain;
+}
+/* Mobile (max-width: 767px) */
+@media (max-width: 767px) {
+    .nav-menu {
+        display: none;
+    }
+    
+    .hamburger-menu {
+        display: block;
+    }
+    
+    .recipe-meta-data {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .footer-section {
+        margin-bottom: 20px;
+    }
+}

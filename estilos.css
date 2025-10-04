@@ -1,0 +1,584 @@
+/* FUNDAMENTOS CSS: Paleta de Colores Suaves y Elegantes (Pastel) */
+:root {
+    /* Nueva Paleta: Menta, Melocotón y Gris Claro (Pastel Suave) */
+    --color-principal: #A8DADC; /* Menta Suave (Accent Primario) */
+    --color-secundario: #454D66; /* Azul Marino Suave (Textos y Fondos Oscuros) */
+    --color-fondo-claro: #F7F7F7; /* Gris Muy Claro (Fondo Principal) */
+    --color-texto-claro: #FFFFFF; /* Texto en fondos oscuros */
+    --color-acento-secundario: #FFC0CB; /* Rosa Melocotón (Accent Secundario/Botones) */
+    --color-sombra: rgba(0, 0, 0, 0.05); /* Sombra muy, muy suave */
+    --color-borde: #E0E0E0;
+    
+    /* Tipografía */
+    --fuente-titulo: 'Playfair Display', serif; /* Elegante */
+    --fuente-cuerpo: 'Montserrat', sans-serif; /* Moderna y legible */
+}
+
+/* RESET y Globales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Modelo de caja consistente */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fuente-cuerpo); /* Tipografía moderna */
+    color: var(--color-secundario);
+    background-color: var(--color-fondo-claro);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+h1, h2, h3 {
+    font-family: var(--fuente-titulo);
+    color: var(--color-secundario); /* Los títulos en color oscuro para contraste */
+    margin-bottom: 0.5em;
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-principal);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #8EB3B4; /* Tono más oscuro del Menta al pasar el mouse */
+}
+
+section {
+    padding: 60px 0;
+}
+
+/* --- HEADER Y NAVEGACIÓN (PASO 2) --- */
+.main-header {
+    background-color: var(--color-texto-claro);
+    border-bottom: 1px solid var(--color-borde);
+    position: sticky; /* Menú sticky */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px var(--color-sombra);
+}
+
+.header-container {
+    display: flex; /* Flexbox para el header */
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    color: var(--color-secundario);
+}
+
+.logo p {
+    font-size: 0.8rem;
+    color: #999;
+    margin-top: -5px;
+}
+
+/* Menú Desktop */
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+}
+
+.nav-menu li {
+    margin-left: 25px;
+}
+
+.nav-menu a {
+    display: block;
+    padding: 5px 0;
+    font-weight: 600;
+    color: var(--color-secundario);
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Reto Creativo: Efecto Subrayado Animado */
+.nav-menu a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--color-acento-secundario); /* Subrayado en rosa pastel */
+    transition: width 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
+
+.hamburger-menu {
+    display: none; /* Ocultar en desktop */
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--color-principal);
+}
+
+/* --- SECCIÓN HERO (PASO 3) --- */
+.hero {
+    background: 
+        linear-gradient(rgba(247, 247, 247, 0.2), rgba(0, 0, 0, 0.4)), /* Gradiente suave */
+        url('../imagenes/hero-bg.jpg') no-repeat center center/cover;
+    height: 80vh; /* Altura de la vista */
+    display: flex; /* Centrar contenido */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--color-texto-claro);
+    animation: fadeIn 1s ease-out; /* Reto Creativo: Animación fade-in */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    color: var(--color-texto-claro);
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+    margin-bottom: 0.25em;
+}
+
+.hero p {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    margin-bottom: 1.5em;
+}
+
+/* Botón Call-to-Action atractivo */
+.cta-button {
+    display: inline-block;
+    background-color: var(--color-acento-secundario); /* Rosa Melocotón */
+    color: var(--color-secundario); /* Texto oscuro en botón claro */
+    padding: 12px 30px;
+    border: 2px solid var(--color-acento-secundario);
+    border-radius: 50px; /* Borde más redondeado, juvenil y elegante */
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: transform 0.3s ease, background-color 0.3s ease; /* Efecto hover */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cta-button:hover {
+    background-color: #F8B3C1; /* Tono más suave al pasar el mouse */
+    transform: translateY(-4px); /* Pequeño levantamiento */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* --- RECETAS DESTACADAS (PASO 4) --- */
+.featured-recipes {
+    background-color: var(--color-texto-claro); /* Fondo blanco limpio para las tarjetas */
+}
+.featured-recipes h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.2rem;
+    color: var(--color-secundario);
+}
+
+.recipes-grid {
+    display: flex; /* Convertir galería a Flexbox */
+    flex-wrap: wrap; /* Para que salten de línea */
+    gap: 30px;
+    justify-content: center; /* Centrar tarjetas horizontalmente */
+}
+
+/* Tarjeta de Receta Profesional */
+.recipe-card {
+    background-color: var(--color-fondo-claro);
+    border-radius: 12px;
+    overflow: hidden;
+    max-width: 350px;
+    flex: 1 1 300px; /* Flex: 1 grow, 1 shrink, 300px base */
+    box-shadow: 0 4px 15px var(--color-sombra); /* Sombra suave para efecto elevado */
+    border: 1px solid var(--color-borde);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto hover que levanta la tarjeta */
+.recipe-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-image {
+    position: relative;
+    height: 200px;
+}
+
+.recipe-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.recipe-badge {
+    position: absolute;
+    top: 15px;
+    right: 0;
+    background-color: var(--color-principal);
+    color: var(--color-secundario);
+    padding: 5px 12px;
+    border-radius: 50px 0 0 50px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.popular-badge {
+    background-color: var(--color-acento-secundario); /* Rosa */
+}
+
+.spicy-badge {
+    background-color: #F4A261; /* Naranja Pastel */
+}
+
+.healthy-badge {
+    background-color: var(--color-principal); /* Menta */
+}
+
+.featured-badge {
+    background-color: #FFEA92; /* Amarillo Pastel */
+    color: var(--color-secundario);
+}
+
+.recipe-content {
+    padding: 20px;
+}
+
+.recipe-content h3 {
+    font-size: 1.5rem;
+    color: var(--color-secundario);
+    margin-top: 0;
+}
+
+.recipe-content p {
+    font-size: 0.95rem;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.recipe-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.recipe-meta span i {
+    color: var(--color-principal); /* Íconos en Menta */
+    margin-right: 5px;
+}
+
+/* Botón atractivo "Ver Receta" */
+.recipe-button {
+    display: block;
+    text-align: center;
+    background-color: var(--color-principal); /* Menta como botón */
+    color: var(--color-secundario);
+    padding: 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.recipe-button:hover {
+    background-color: #9EC0C2;
+}
+
+/* --- CATEGORÍAS (PASO 5) --- */
+.categories {
+    background-color: #EDEDED; /* Gris pastel para la sección */
+    text-align: center;
+}
+
+.categories h2 {
+    color: var(--color-secundario);
+    margin-bottom: 40px;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.category-card {
+    background-color: var(--color-texto-claro);
+    border: 1px solid var(--color-borde);
+    border-radius: 10px;
+    padding: 30px 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    background-color: #F8F8F8;
+}
+
+.category-icon i {
+    font-size: 3rem;
+    color: var(--color-acento-secundario); /* Iconos en Rosa Melocotón */
+    margin-bottom: 10px;
+}
+
+.category-card h3 {
+    margin-bottom: 5px;
+    color: var(--color-secundario);
+}
+
+.category-card p {
+    font-size: 0.9rem;
+    color: #999;
+}
+
+/* --- SOBRE MÍ (PASO 6) --- */
+.about-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding: 40px 15px;
+}
+
+.about-text {
+    flex: 2;
+}
+
+.about-text h2 {
+    font-size: 2rem;
+    color: var(--color-secundario);
+}
+
+.about-text p {
+    margin-bottom: 15px;
+}
+
+.about-image {
+    flex: 1;
+    max-width: 300px;
+    border-radius: 50%; /* Foto de perfil circular, más juvenil */
+    overflow: hidden;
+    border: 5px solid var(--color-principal);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.about-image img:hover {
+    transform: scale(1.05); /* Zoom sutil al pasar el mouse */
+}
+
+.social-links a {
+    margin-right: 20px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.social-links a i {
+    margin-right: 5px;
+    color: var(--color-acento-secundario); /* Iconos sociales en rosa */
+}
+
+/* --- NEWSLETTER (PASO 7) --- */
+.newsletter {
+    background-color: var(--color-principal); /* Fondo Menta */
+    color: var(--color-secundario);
+    text-align: center;
+    padding: 50px 0;
+}
+
+.newsletter h2 {
+    color: var(--color-secundario);
+    margin-bottom: 10px;
+}
+
+.newsletter p {
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.newsletter-form input[type="email"] {
+    flex-grow: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    font-size: 1rem;
+    color: var(--color-secundario);
+}
+
+.newsletter-form button {
+    background-color: var(--color-acento-secundario); /* Botón en Rosa Melocotón */
+    color: var(--color-secundario);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.newsletter-form button:hover {
+    background-color: #F8B3C1;
+}
+
+/* --- FOOTER (PASO 8) --- */
+.main-footer {
+    background-color: var(--color-secundario); /* Fondo Azul Marino Suave (oscuro) */
+    color: #E0E0E0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 0;
+    flex-wrap: wrap; /* Responsive */
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin: 15px;
+}
+
+.footer-section h3 {
+    font-size: 1.5rem;
+    color: var(--color-texto-claro);
+    margin-bottom: 15px;
+}
+
+.footer-section h4 {
+    color: var(--color-principal); /* Menta para subtítulos */
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li a {
+    color: #E0E0E0;
+    display: block;
+    padding: 3px 0;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: var(--color-acento-secundario); /* Rosa Melocotón al pasar el mouse */
+}
+
+.contact-info p i {
+    margin-right: 10px;
+    color: var(--color-acento-secundario);
+}
+
+.footer-bottom {
+    background-color: #383F54;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.85rem;
+    color: #B0B0B0;
+}
+
+/* --- DISEÑO RESPONSIVE: Mobile First --- */
+
+/* Versión Tablet (min-width: 768px) */
+@media (min-width: 768px) {
+    /* Ajustes para layout de tablet */
+    .about-content {
+        flex-direction: row;
+    }
+    
+    .footer-content {
+        justify-content: space-around;
+        gap: 20px;
+    }
+}
+
+/* Versión Desktop (min-width: 1024px) */
+@media (min-width: 1024px) {
+    /* Ajustes para desktop */
+    .hero {
+        height: 90vh;
+    }
+
+    .hero h1 {
+        font-size: 4.5rem;
+    }
+    
+    .recipes-grid {
+        justify-content: space-between; /* Distribución de espacio más amplia */
+    }
+}
+
+/* Mobile (max-width: 767px) - Ocultar menú desktop y mostrar hamburguesa */
+@media (max-width: 767px) {
+    .nav-menu {
+        display: none; /* Ocultar menú en móvil */
+    }
+    
+    .hamburger-menu {
+        display: block; /* Mostrar ícono de hamburguesa */
+    }
+
+    .about-content {
+        flex-direction: column; /* Apilar secciones en móvil */
+    }
+    
+    .about-text, .about-image {
+        flex: auto;
+        max-width: 100%;
+        text-align: center;
+    }
+    
+    .about-image {
+        border-radius: 10px; /* Cuadrado en móvil */
+    }
+    
+    .social-links {
+        margin-top: 20px;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .footer-section {
+        margin-bottom: 30px;
+    }
+}
